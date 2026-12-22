@@ -1,5 +1,7 @@
 # IC Python Marketplace
 
+> **Archived, 22 Dec 2026.** This repository is no longer maintained. Its last release is v0.1.2.
+
 A simple marketplace for trading ICRC-1 (fungible) and ICRC-7 (non-fungible) tokens on the Internet Computer.
 
 ## Features
